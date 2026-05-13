@@ -33,7 +33,7 @@
 
     <p>
       © 2026 UBUMWE HOTEL. &nbsp All Rights Reserved
-      &nbsp &nbspDeveloped by IT HUBBY Honore 🤙👌👍👊👏🙏 
+      &nbsp &nbspDeveloped by Gideon the one and only 🤙👌👍👊👏🙏 
     </p>
 
   </footer>
@@ -42,7 +42,7 @@
 <style scoped>
 
 .footer{
-  background-color: #222;
+  background-color:darkblue;
   color: white;
   text-align: center;
   padding: 20px;
